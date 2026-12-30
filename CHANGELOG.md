@@ -1,0 +1,69 @@
+# Novedades de Rusty Explorer
+
+Qué trae cada versión propia, la más nueva arriba. El programa lee este mismo archivo y lo enseña en Configuración › Sistema.
+
+## 1.0.0 — 30/12/2026
+
+Se actualiza solo desde GitHub y Ferry llega a los archivos de tus otros equipos.
+
+- Las versiones nuevas se descargan solas. Cuando una está lista sale el botón «Reiniciar» junto al buscador
+- Novedades: esta lista en Configuración › Sistema, y una ventana la primera vez que abres una versión nueva
+- Ferry: ver y copiar los archivos del otro equipo, y suspenderlo, reiniciarlo, apagarlo o encenderlo. Viene apagado
+- Ferry ya no da por bueno un archivo que se acortó mientras se enviaba
+- El color de énfasis funciona, y hay cinco fondos: liso, dos Mica, acrílico y cristal
+- Barra de espacio ocupado en los discos de la barra lateral, con su interruptor
+- Dibujos en Configuración que enseñan qué hace cada ajuste
+
+## 30/12/2026, 18:37
+
+Configuración mucho más corta y pull requests desde el clic derecho.
+
+- Configuración reducida a 8 páginas, casi todo con un interruptor
+- Git: crear pull requests, verlos y abrir GitHub desde el clic derecho
+
+## 30/12/2026, 16:51
+
+- Ya no sale la pantalla grande del programa original al actualizar
+
+## 30/12/2026, 16:25
+
+- Textos más claros en la página de Actualizaciones
+
+## 30/12/2026, 16:21
+
+- Rusty Explorer se actualiza desde el propio programa, con un botón
+
+## 30/12/2026, 15:42
+
+- Al pulsar un equipo de Ferry ves lo que te ha enviado
+- Página de Ferry con todos tus equipos y si están conectados
+
+## 30/12/2026, 14:14
+
+- El desplegable de «Red» se abre y enseña los aparatos de tu red
+- Los botones de minimizar, maximizar y cerrar miden lo mismo que en Windows
+- HyperDownload se abre dentro de la ventana
+- Apartado propio para Ferry en la barra lateral
+
+## 30/12/2026, 13:28
+
+Pasa a llamarse Rusty Explorer.
+
+- Estilo «Windows 11», como el Explorador de Windows
+- «Explorador» y HyperDownload en la barra lateral
+
+## 30/12/2026, 3:33
+
+- Menú de cada equipo de Ferry: enviar archivos, una carpeta o lo copiado, y ver lo recibido
+
+## 30/12/2026, 3:16
+
+- Cada equipo de Ferry sale con su icono y dice si está conectado
+- Deja de actualizarse con las versiones del Rusty Files original
+
+## 30/12/2026, 2:52
+
+Primera versión propia, hecha a partir de Rusty Files 1.3.5.
+
+- Los equipos de Ferry salen en la barra lateral
+- El botón «Explorador» abre el de Windows sin parpadeos
