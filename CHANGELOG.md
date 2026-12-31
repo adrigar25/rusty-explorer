@@ -2,6 +2,17 @@
 
 Qué trae cada versión propia, la más nueva arriba. El programa lee este mismo archivo y lo enseña en Configuración › Sistema.
 
+## 1.0.2 — 31/12/2026
+
+Lo que copias en un equipo se pega en el otro.
+
+- Portapapeles compartido entre tus equipos de Ferry: texto, imágenes y archivos. Está apagado; se enciende en Configuración, en Ferry
+- Eliges con qué equipos se comparte
+- Los archivos copiados en otro equipo se bajan al pegarlos en Rusty Explorer
+- Lo que un gestor de contraseñas marca como privado no se manda
+- Vincular un equipo es más seguro: nadie en medio puede amañar el código, y un desconocido ya no puede pedírtelo si solo te ven tus equipos. Para vincular uno nuevo, los dos tienen que estar actualizados
+- El puntero cambia a la mano también en las pestañas
+
 ## 1.0.1 — 31/12/2026
 
 Los archivos de tus otros equipos se ven sin abrirlos, y el cristal se queda en el fondo.
