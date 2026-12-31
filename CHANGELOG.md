@@ -2,6 +2,19 @@
 
 Qué trae cada versión propia, la más nueva arriba. El programa lee este mismo archivo y lo enseña en Configuración › Sistema.
 
+## 1.0.8 — 31/12/2026
+
+Al salir de casa, tus equipos siguen conectados.
+
+- Al cambiar de la wifi de casa a otra red, un equipo podía quedarse como «No conectado» hasta reiniciar el programa. Ya no pasa
+
+Un botón para reconectar.
+
+- «Reconectar» está en la página de Ferry, en la de un equipo que no aparece y en su menú del clic derecho: vuelve a buscar tus equipos sin reiniciar el programa
+- Mientras lo intenta, el punto se pone amarillo y pone «Conectando…», en vez de decir que no está conectado
+- Al cambiar de red, lo intenta solo
+- Enviar a un equipo que está fuera de casa empieza antes
+
 ## 1.0.7 — 31/12/2026
 
 «Puerta de casa»: si puedes encender este PC desde fuera.
