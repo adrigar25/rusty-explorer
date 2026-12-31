@@ -2,6 +2,15 @@
 
 Qué trae cada versión propia, la más nueva arriba. El programa lee este mismo archivo y lo enseña en Configuración › Sistema.
 
+## 1.0.9 — 31/12/2026
+
+Un solo ratón y un solo teclado para el PC y el Mac.
+
+- Lleva el ratón hasta el borde de la pantalla y pasa al otro equipo, con el teclado. Se enciende en Configuración › Ferry › Ratón y teclado, en los dos equipos
+- En el plano ves las pantallas de los dos: arrastra las del otro a donde están en tu mesa
+- Funciona por la red de casa y desde fuera, y los ajustes dicen cuánto retraso hay
+- Ctrl+Alt+Esc trae el ratón de vuelta siempre. Si se corta la conexión, vuelve solo
+
 ## 1.0.8 — 31/12/2026
 
 Al salir de casa, tus equipos siguen conectados.
