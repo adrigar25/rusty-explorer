@@ -2,6 +2,19 @@
 
 Qué trae cada versión propia, la más nueva arriba. El programa lee este mismo archivo y lo enseña en Configuración › Sistema.
 
+## 1.0.4 — 31/12/2026
+
+Tus equipos de Ferry, desde cualquier red y siempre al día.
+
+- «Usar desde fuera de casa», en Configuración › Ferry: tus equipos emparejados se ven aunque estén en otra red. Está apagado, y se inicia sesión en Tailscale una sola vez
+- La página de cada equipo enseña lo recibido y, debajo, sus discos en grande y sus archivos
+- Conectado o desconectado, al momento y en los dos equipos a la vez
+- Un equipo olvidado se puede volver a emparejar aunque él te siga teniendo en confianza. Si es él quien te ha olvidado, lo dice
+- Lo que copias en otro equipo, archivos y carpetas incluidos, se pega y se arrastra en cualquier programa, en el escritorio y en el Explorador de Windows
+- El clic derecho del escritorio ofrece «Pegar» también con texto, imágenes y archivos de otro equipo
+- Al copiar desde otro equipo se ve cuánto falta de verdad, sobre el tamaño total
+- Espacio enseña cualquier archivo de otro equipo, con su avance mientras llega
+
 ## 1.0.3 — 31/12/2026
 
 El cristal se lee bien, y tus repositorios de GitHub están a mano.
