@@ -2,6 +2,16 @@
 
 Qué trae cada versión propia, la más nueva arriba. El programa lee este mismo archivo y lo enseña en Configuración › Sistema.
 
+## 1.0.3 — 31/12/2026
+
+El cristal se lee bien, y tus repositorios de GitHub están a mano.
+
+- Los menús, las barras y los paneles de cristal son bastante más opacos: el texto se lee haya lo que haya detrás
+- También se lee mejor la ventana entera con el fondo de cristal o acrílico
+- GitHub en la barra lateral: todos tus repositorios, con buscador. Desde ahí los descargas o los abres
+- Conecta tu cuenta en Configuración › Ferry y descargas › GitHub. Puedes tener varias y elegir cuál ves
+- Encender un equipo de Ferry es ahora un icono, en vez de un botón
+
 ## 1.0.2 — 31/12/2026
 
 Lo que copias en un equipo se pega en el otro.
