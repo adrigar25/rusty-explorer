@@ -2,6 +2,16 @@
 
 Qué trae cada versión propia, la más nueva arriba. El programa lee este mismo archivo y lo enseña en Configuración › Sistema.
 
+## 1.0.1 — 31/12/2026
+
+Los archivos de tus otros equipos se ven sin abrirlos, y el cristal se queda en el fondo.
+
+- Espacio enseña los archivos de otro equipo de Ferry, y el panel de vista previa también
+- Las fotos, los vídeos cortos y los PDF de otro equipo enseñan su miniatura, que va cargando poco a poco
+- «Abrir elementos con un solo clic» deja elegir solo carpetas y discos: un clic en un archivo lo selecciona
+- Los discos de otro equipo salen como discos, también los del Mac
+- Con el fondo de cristal, la pestaña abierta, el botón «+» y la fila elegida de Configuración son planos, como en el Explorador
+
 ## 1.0.0 — 30/12/2026
 
 Se actualiza solo desde GitHub y Ferry llega a los archivos de tus otros equipos.
