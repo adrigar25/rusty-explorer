@@ -2,6 +2,14 @@
 
 Qué trae cada versión propia, la más nueva arriba. El programa lee este mismo archivo y lo enseña en Configuración › Sistema.
 
+## 1.0.10 — 31/12/2026
+
+El ratón compartido va mucho más fluido.
+
+- El ratón del Mac ya no va a tirones en el PC: antes se perdía parte de lo que lo movías
+- Cuando la wifi llega a saltos, el movimiento se reparte para que se vea seguido
+- Al pasar al otro equipo, el puntero del PC se esconde en vez de quedarse en medio de la pantalla
+
 ## 1.0.9 — 31/12/2026
 
 Un solo ratón y un solo teclado para el PC y el Mac.
