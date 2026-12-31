@@ -2,6 +2,13 @@
 
 Qué trae cada versión propia, la más nueva arriba. El programa lee este mismo archivo y lo enseña en Configuración › Sistema.
 
+## 1.0.5 — 31/12/2026
+
+Abre Claude en tu otro equipo.
+
+- Botón «Abrir Claude» en la página de cada equipo y en su menú: se abre allí, en los dos sentidos. Sale si el otro equipo tiene Claude y deja que lo apaguen desde otro (Configuración › Ferry)
+- Si lo que copias de otro equipo no cabe en el disco, la copia se para, no deja nada a medias y te lo dice
+
 ## 1.0.4 — 31/12/2026
 
 Tus equipos de Ferry, desde cualquier red y siempre al día.
