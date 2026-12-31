@@ -2,6 +2,12 @@
 
 Qué trae cada versión propia, la más nueva arriba. El programa lee este mismo archivo y lo enseña en Configuración › Sistema.
 
+## 1.0.6 — 31/12/2026
+
+«Abrir Claude» también hacia este PC.
+
+- El botón no salía en el otro equipo aunque este PC tuviera Claude, si estaba instalado como aplicación de Windows
+
 ## 1.0.5 — 31/12/2026
 
 Abre Claude en tu otro equipo.
