@@ -2,6 +2,29 @@
 
 Qué trae cada versión propia, la más nueva arriba. El programa lee este mismo archivo y lo enseña en Configuración › Sistema.
 
+## 1.0.7 — 31/12/2026
+
+«Puerta de casa»: si puedes encender este PC desde fuera.
+
+- Debajo de tus equipos, en Ferry, pone si el decodificador está conectado, si tiene Tailscale cerrado o si no hay conexión, y cuándo se vio por última vez
+- Si se cae mientras estás en casa, te avisa para que puedas arreglarlo
+
+«Compartir» también con Ferry.
+
+- En el botón de arriba y en el del clic derecho salen tus equipos: un clic y se envía. «Compartir con Windows…» sigue debajo
+- Cada equipo lleva su puntito, también en «Enviar con Ferry»: verde si está conectado, gris si no
+
+La barra lateral, más limpia.
+
+- Cada equipo de Ferry lleva solo un punto de color, y su icono está a la altura del nombre
+- En las páginas de Ferry, el punto va delante de «Conectado»
+
+La Configuración, ordenada.
+
+- Cada opción está en su categoría, y cada página tiene sus apartados
+- Ferry tiene su propia categoría
+- «Arranque y Windows» es nueva: ahí se elige que arranque con el ordenador en segundo plano, sin abrir ninguna ventana, para que Ferry esté listo
+
 ## 1.0.6 — 31/12/2026
 
 «Abrir Claude» también hacia este PC.
