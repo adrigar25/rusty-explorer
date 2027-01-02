@@ -2,6 +2,19 @@
 
 Qué trae cada versión propia, la más nueva arriba. El programa lee este mismo archivo y lo enseña en Configuración › Sistema.
 
+## 1.0.11 — 31/12/2026
+
+Un solo puntero para tus dos equipos, si quieres.
+
+- Nueva opción en Ajustes › Ferry: los dos ratones mueven el mismo puntero y los dos teclados escriben donde esté
+- Se elige en un equipo y queda igual en el otro. Apagada, cada equipo sigue con su puntero. Solo sale si el otro equipo está actualizado
+- Al devolver el ratón al otro equipo ya no se queda pegado al borde de su pantalla
+- Con las pantallas apagadas o el PC bloqueado, el ratón del otro equipo no entra: ya no lo despierta
+- Si el otro equipo no quiere el ratón (dormido o bloqueado), ya no va y vuelve sin parar contra el borde
+- Una tecla que tenías pulsada al pasar el ratón ya no se queda «pegada» en el PC
+- Si los dos equipos se lían sobre dónde está el puntero, el ratón y el teclado vuelven solos al PC
+- Suspender este PC desde otro equipo es inmediato; reiniciar y apagar avisan 5 segundos en vez de 10
+
 ## 1.0.10 — 31/12/2026
 
 El ratón compartido va mucho más fluido.
